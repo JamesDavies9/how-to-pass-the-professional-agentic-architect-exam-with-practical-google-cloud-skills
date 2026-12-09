@@ -1,0 +1,1 @@
+# how-to-pass-the-professional-agentic-architect-exam-with-practical-google-cloud-skills
